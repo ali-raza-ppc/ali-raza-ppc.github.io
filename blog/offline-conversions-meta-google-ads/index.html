@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-M5S7SNMP');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offline Conversions: Sending CRM Data Back to Meta and Google Ads | Ali Raza</title>
+<meta name="description" content="How to send CRM and offline conversion data back to Meta and Google Ads: enhanced conversions for leads, GCLID imports, Meta Conversions API for CRM, what data to capture, matching, and how to optimise for qualified leads and sales.">
+<link rel="canonical" href="https://ali-raza-ppc.github.io/blog/offline-conversions-meta-google-ads/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ali-raza-ppc.github.io/blog/offline-conversions-meta-google-ads/">
+<meta property="og:title" content="Offline Conversions: Sending CRM Data Back to Meta and Google Ads | Ali Raza">
+<meta property="og:description" content="How to send CRM and offline conversion data back to Meta and Google Ads: enhanced conversions for leads, GCLID imports, Meta Conversions API for CRM, what data to capture, matching, and how to optimise for qualified leads and sales.">
+<meta property="og:image" content="https://ali-raza-ppc.github.io/ali-raza.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/ali-raza.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.article{max-width:740px;margin:0 auto}
+.article h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;letter-spacing:-.025em;margin-top:14px}
+.article .meta{display:flex;align-items:center;gap:12px;margin-top:22px;color:var(--muted);font-size:.92rem}
+.article .meta img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--accent)}
+.article .meta b{color:var(--ink);display:block}
+.body{font-size:1.08rem;line-height:1.75;color:var(--ink)}
+.body p,.body ul,.body ol{margin:0 0 18px}
+.body h2{font-size:clamp(1.45rem,2.6vw,1.9rem);margin:44px 0 14px}
+.body h3{font-size:1.2rem;margin:28px 0 10px}
+.body ul,.body ol{padding-left:22px}
+.body li{margin-bottom:8px}
+.body .tldr{background:var(--accent-soft);border-radius:14px;padding:20px 22px;margin:28px 0}
+.body .tldr p{margin:0}
+.body .tldr ul{margin:10px 0 0}
+.body table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.95rem}
+.body th,.body td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.body th{background:var(--band)}
+.cta-box{background:var(--ink);color:var(--bg);border-radius:18px;padding:28px;margin:44px 0 0}
+.cta-box h2{color:var(--bg);margin:0 0 10px;font-size:1.6rem}
+.cta-box p{color:color-mix(in srgb,var(--bg) 78%,var(--ink));margin:0 0 18px}
+.posts{display:grid;gap:18px;max-width:820px}
+.post{display:block;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 24px;text-decoration:none;color:var(--ink)}
+.post:hover{border-color:var(--accent)}
+.post p{color:var(--muted);margin-top:8px}
+.post small{font:500 .78rem var(--mono);color:var(--accent);letter-spacing:.08em;text-transform:uppercase}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Offline Conversions: Sending CRM Data Back to Meta and Google", "description": "How to send CRM and offline conversion data back to Meta and Google Ads: enhanced conversions for leads, GCLID imports, Meta Conversions API for CRM, what data to capture, matching, and how to optimise for qualified leads and sales.", "datePublished": "2026-11-28", "dateModified": "2026-11-28", "author": {"@type": "Person", "name": "Ali Raza", "url": "https://ali-raza-ppc.github.io/", "jobTitle": "Performance Marketing Specialist", "sameAs": ["https://www.linkedin.com/in/ali-raza-ads-manager/", "https://github.com/ali-raza-ppc"]}, "publisher": {"@type": "Person", "name": "Ali Raza", "url": "https://ali-raza-ppc.github.io/", "jobTitle": "Performance Marketing Specialist", "sameAs": ["https://www.linkedin.com/in/ali-raza-ads-manager/", "https://github.com/ali-raza-ppc"]}, "mainEntityOfPage": "https://ali-raza-ppc.github.io/blog/offline-conversions-meta-google-ads/", "image": "https://ali-raza-ppc.github.io/ali-raza.jpg"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ali-raza-ppc.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ali-raza-ppc.github.io/blog/"}, {"@type": "ListItem", "position": 3, "name": "Offline Conversions: Sending CRM Data Back to Meta and Google", "item": "https://ali-raza-ppc.github.io/blog/offline-conversions-meta-google-ads/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are offline conversions in Google Ads and Meta?", "acceptedAnswer": {"@type": "Answer", "text": "Offline conversions are outcomes that happen after the online lead, such as a qualified call, a booked meeting or a closed sale, that you send back from your CRM to the ad platform so it can attribute and optimise for them."}}, {"@type": "Question", "name": "Do I need the GCLID to upload offline conversions to Google Ads?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. Enhanced conversions for leads let Google match uploaded outcomes using hashed email or phone captured at the time of the lead. GCLID import is still supported."}}, {"@type": "Question", "name": "How do I send CRM data back to Meta?", "acceptedAnswer": {"@type": "Answer", "text": "Use the Conversions API, either through a supported CRM integration in Events Manager, an automation tool, a server integration or manual uploads. For lead ads, include the Meta lead ID with each stage event."}}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M5S7SNMP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">Ali Raza<span>.</span></a>
+    <nav aria-label="Site">
+      <a href="/#about">About</a>
+      <a href="/#results">Results</a>
+      <a href="/#services">Services</a>
+      <a href="/blog/">Blog</a>
+      <a class="cta" href="https://wa.me/923045998268?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio%20and%20want%20a%20free%20ad%20audit." target="_blank" rel="noopener">Free audit</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding-bottom:24px">
+    <div class="wrap"><div class="article">
+      <p class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Tracking &amp; Analytics</p>
+      <p class="eyebrow">Tracking &amp; Analytics</p>
+      <h1>Offline Conversions: Sending CRM Data Back to Meta and Google</h1>
+      <div class="meta"><img src="/ali-raza.jpg" alt="Ali Raza" width="44" height="44"><div><b>Ali Raza</b>Performance Marketing Specialist · 9 min read · Nov 2026</div></div>
+    </div></div>
+  </section>
+  <section style="padding-top:8px">
+    <div class="wrap"><article class="article body">
+<p>If you run lead generation, the conversion your ad platform sees (a form fill, a call, a WhatsApp tap) is only the start. The sale happens later, often offline, in a CRM or a sales call. When Meta and Google only see the first step, they optimise for cheap leads, not good ones. Offline conversions close that gap by sending real outcomes back to the platforms.</p>
+<div class="tldr"><p><b>Quick summary</b></p><ul><li>Capture click IDs and contact details with every lead.</li><li>Record outcomes such as qualified, booked and won in your CRM.</li><li>Send them to Google Ads (enhanced conversions for leads or GCLID import) and Meta (Conversions API for CRM).</li><li>Once volume is enough, optimise bidding for the qualified stage.</li></ul></div>
+
+<h2>Why offline conversions matter</h2>
+<p>Two campaigns can deliver the same cost per lead while one produces five times more sales. Without CRM data, the platform can't tell them apart. With offline conversions, you can see cost per qualified lead and cost per sale by campaign, and the algorithm learns what a good lead looks like. This is the biggest lever I know for <a href="/blog/facebook-lead-ads-quality/">improving lead quality</a>.</p>
+
+<h2>Step 1: Capture the right data with every lead</h2>
+<ul>
+<li><b>Click IDs:</b> <code>gclid</code> (plus <code>gbraid</code>/<code>wbraid</code>) from Google, <code>fbclid</code>/<code>fbc</code> from Meta. Save them from the landing page URL or cookies into hidden form fields.</li>
+<li><b>Contact details:</b> email and phone number. These are hashed before sending and used for matching.</li>
+<li><b>Lead time stamp</b> and <b>source/UTMs</b>.</li>
+<li><b>For Meta lead ads:</b> the Meta lead ID, which comes with each lead form submission.</li>
+</ul>
+
+<h2>Step 2: Define your stages</h2>
+<p>Agree on a few clear CRM stages and what each means. For example:</p>
+<table><tr><th>Stage</th><th>Meaning</th><th>Send to platforms?</th></tr>
+<tr><td>Lead</td><td>Form, call or chat received</td><td>Already tracked online</td></tr>
+<tr><td>Qualified</td><td>Real need, budget and location fit</td><td>Yes – main optimisation target</td></tr>
+<tr><td>Booked / Quoted</td><td>Meeting or quote given</td><td>Yes</td></tr>
+<tr><td>Won</td><td>Paid customer, with value</td><td>Yes, with revenue</td></tr></table>
+<p>Pick a qualified stage that happens often enough. If you only get a handful of sales a month, the platform can't optimise for sales, but it can for qualified leads.</p>
+
+<h2>Step 3: Send data to Google Ads</h2>
+<ul>
+<li><b>Enhanced conversions for leads:</b> your website sends hashed email or phone when the lead is submitted. Later you upload the outcome with the same hashed details, and Google matches it. This works without storing the GCLID and is Google's recommended approach.</li>
+<li><b>GCLID import:</b> upload a file or use an integration with the GCLID, conversion name, time and value for each qualified lead or sale.</li>
+<li><b>Integrations:</b> HubSpot, Salesforce, Zapier and Google's Data Manager can automate uploads instead of manual CSVs.</li>
+</ul>
+<p>Create separate conversion actions for each stage, set the one you want to bid on as primary and others as secondary.</p>
+
+<h2>Step 4: Send data to Meta</h2>
+<p>Meta's older Offline Conversions API has been replaced by the <b>Conversions API</b>, which now handles CRM and offline events too. You can:</p>
+<ul>
+<li>Connect a CRM integration in Events Manager (HubSpot, Salesforce, Zoho and others are supported), or</li>
+<li>Send events through the Conversions API from your server or a tool like Zapier or Make, or</li>
+<li>Upload offline events manually in Events Manager.</li>
+</ul>
+<p>For Meta lead ads, include the <b>lead ID</b> and send stage events like <code>Lead</code> → <code>QualifiedLead</code> → <code>Purchase</code>. Meta's conversion leads optimisation can then use your CRM stages to find people more likely to become qualified leads. For website leads, include hashed email and phone, plus <code>fbc</code> where available.</p>
+
+<h2>Step 5: Keep it timely and clean</h2>
+<ul>
+<li><b>Upload often:</b> daily if possible. Old data helps less, and platforms have time limits on how late conversions can be uploaded.</li>
+<li><b>Normalise before hashing:</b> lowercase emails, phone numbers in international format with country code.</li>
+<li><b>Check match rates</b> in Google Ads diagnostics and Meta Events Manager.</li>
+<li><b>Respect privacy:</b> make sure your privacy policy and consent cover sharing hashed data with ad platforms.</li>
+</ul>
+
+<h2>Start simple</h2>
+<p>You don't need a perfect system on day one. Many of my lead-gen clients start with a Google Sheet where the sales team marks leads as qualified or won, then a weekly upload. Once it proves its value, we automate. For businesses where WhatsApp is the main channel, combine this with <a href="/blog/track-whatsapp-clicks-conversions/">WhatsApp click tracking</a> and a campaign code in the pre-filled message.</p>
+
+<div class="tldr related-guides"><p><b>Related guides</b></p><ul><li><a href="/blog/facebook-lead-ads-quality/">How to Get Better Quality Leads From Facebook Lead Ads</a></li><li><a href="/blog/track-whatsapp-clicks-conversions/">How to Track WhatsApp Clicks as Conversions in GA4 and Meta</a></li><li><a href="/blog/google-tag-manager-for-marketers/">Google Tag Manager for Marketers: The Essentials</a></li><li><a href="/blog/server-side-tracking-ecommerce/">Server-Side Tracking for E-commerce: Is It Worth It?</a></li><li><a href="/blog/meta-attribution-settings-explained/">Meta Attribution Settings Explained (7-Day Click vs 1-Day View)</a></li></ul></div>
+
+      <h2>Frequently asked questions</h2>
+      <h3>What are offline conversions in Google Ads and Meta?</h3><p>Offline conversions are outcomes that happen after the online lead, such as a qualified call, a booked meeting or a closed sale, that you send back from your CRM to the ad platform so it can attribute and optimise for them.</p><h3>Do I need the GCLID to upload offline conversions to Google Ads?</h3><p>Not always. Enhanced conversions for leads let Google match uploaded outcomes using hashed email or phone captured at the time of the lead. GCLID import is still supported.</p><h3>How do I send CRM data back to Meta?</h3><p>Use the Conversions API, either through a supported CRM integration in Events Manager, an automation tool, a server integration or manual uploads. For lead ads, include the Meta lead ID with each stage event.</p>
+      <div class="cta-box"><h2>Get a free 15-minute ad audit</h2><p>I'm Ali Raza, a performance marketer with 6+ years and $10M+ in Meta, Google and TikTok ad spend managed. I'll review your account and tracking and show you the biggest opportunities.</p>
+      <div class="actions" style="margin-top:0"><a class="btn primary" href="https://wa.me/923045998268?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio%20and%20want%20a%20free%20ad%20audit." target="_blank" rel="noopener">Message me on WhatsApp</a><a class="btn" href="/google-ads-lead-generation/" style="background:transparent;color:inherit">Google &amp; Meta lead generation for service businesses</a></div></div>
+    </article></div>
+  </section>
+  <section class="band">
+    <div class="wrap"><div class="head"><p class="eyebrow">Keep reading</p><h2>More guides</h2></div><div class="posts"><a class="post" href="/blog/facebook-lead-ads-quality/"><small>Lead generation</small><h3>How to Get Better Quality Leads From Facebook Lead Ads</h3></a><a class="post" href="/blog/track-whatsapp-clicks-conversions/"><small>Tracking &amp; Analytics</small><h3>How to Track WhatsApp Clicks as Conversions in GA4 and Meta</h3></a><a class="post" href="/blog/google-tag-manager-for-marketers/"><small>Tracking &amp; Analytics</small><h3>Google Tag Manager for Marketers: The Essentials</h3></a></div></div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Ali Raza · Performance Marketing · <a href="/" style="color:inherit">Portfolio</a> · <a href="/blog/" style="color:inherit">Blog</a> · <a href="/meta-ads-expert-for-shopify/" style="color:inherit">Meta ads for Shopify</a> · <a href="/google-ads-lead-generation/" style="color:inherit">Lead generation</a></div></footer>
+<a class="wa-float" href="https://wa.me/923045998268?text=Hi%20Ali%2C%20I%20saw%20your%20portfolio%20and%20want%20a%20free%20ad%20audit." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.7c1.9 1 4 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-4 1 1.1-3.9-.3-.4C5.6 19.9 5.1 18 5.1 16 5.1 10 10 5.2 16 5.2S26.9 10 26.9 16 22 26.7 16 26.7zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+</body>
+</html>
